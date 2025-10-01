@@ -1,0 +1,78 @@
+Start up
+  01234567890123456789
+0|     =[ ><> ]=      
+1|  Flush controller  
+2|   hugoflavio.com   
+3|    v.4.20250924    
+
+Number of devices connected
+  01234567890123456789
+0|                    
+1| How many operators?
+2|         1     
+3|             Confirm
+
+default phase times
+  01234567890123456789
+0|Default phase length 
+1|    Flush 0000s     
+2|    Meas. 0000s     
+3|             Confirm
+
+
+
+Emergency flush pop-up
+  01234567890123456789
+0| FLUSH BTN PRESSED.
+1|  Switching all to
+2|   perm flush in
+3|    3.. 2.. 1..
+
+Emergency flush pop-up
+  01234567890123456789
+0| FLUSH BTN PRESSED.
+1| All pumps switched
+2| to permanent flush.
+3| (reset btn to exit)
+
+Reset phases
+  01234567890123456789
+0|Resetting will make 
+1|cycles return to F0.
+2|Proceed with reset? 
+3|     No     Yes     
+
+Device warning phases
+  01234567890123456789
+0|  !!! WARNING !!!   
+1|     Device  x      
+2|  did not respond   
+3|    to command!!    
+
+Main menu
+  01234567890123456789
+0| 01|1 F000 000| Mode
+1|>02|2 F000 000| Dur.
+2| 03|3 F000 000| Rset
+3| 04|4 F000 000|  
+
+Mode menu
+  01234567890123456789
+0|>01 1C 2C 3C 4C|All
+1| 02 1C 2C 3C 4C|None
+2| 03 1C 2C 3C 4C|Exit
+3| 04 1C 2C 3C 4C| 
+
+Duration menu
+  01234567890123456789
+0|-01|1M000F000|  Mult
+1| 02|2M000F000|  None
+2| 03|3M000F000|  Exit
+3| 04|4M0000F0000|Exit 
+
+Duration multiple menu
+  01234567890123456789
+0| 01: 1 2 3 4 | M000
+1| 02: 1 2 3 4 | F000
+2| 03: 1 2 3 4 | Save
+3| 04: 1 2 3 4 | Abrt
